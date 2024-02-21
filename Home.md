@@ -8,3 +8,10 @@
 
 ### Expected Future Progression:   
    * Designing and building the parser for our programming language
+
+
+### Code Examples:
+```
+// 3*(5-3)
+3 mix Preheat 5 slice 3 Oven BAKE
+```
