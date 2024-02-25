@@ -9,6 +9,20 @@
 ### Expected Future Progression:   
    * Designing and building the parser for our programming language
 
+### Tokens
+```
+('QTY', r'\d+'),
+('+', r'add|Add|ADD'),
+('-', r'slice|Slice|SLICE'),
+('*', r'mix|,Mix|MIX'),
+('/', r'fold|Fold|FOLD'),
+('(', r'preheat|Preheat|PREHEAT'),
+(')', r'oven|Oven|OVEN'),
+('\n', r'bake|Bake|BAKE'),
+('ID', r'[a-zA-Z_]\w*'),
+('WHITESPACE', r'\s+'),
+('UNKNOWN', r'.')
+```
 
 ### Code Examples:
 ```
