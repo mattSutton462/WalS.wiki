@@ -3,7 +3,6 @@
 
 ### Completed:
    * Decided on a name for our programming language: WalS
-   * Picked our lexical analyzer generals of choice: PLY (Python Lex-Yacc)
    * Designing and building the lexical analyzer (scanner/lexer) for our programming language.
 
 ### Expected Future Progression:   
@@ -11,21 +10,23 @@
 
 ### Tokens
 ```
-('QTY', r'\d+'),
-('+', r'add|Add|ADD'),
-('-', r'slice|Slice|SLICE'),
-('*', r'mix|,Mix|MIX'),
-('/', r'fold|Fold|FOLD'),
-('(', r'preheat|Preheat|PREHEAT'),
-(')', r'oven|Oven|OVEN'),
-('\n', r'bake|Bake|BAKE'),
+('FLOAT', r'\d+\.\d+'),
+('INT', r'\d+'),
+('ADD', r'add|Add|ADD'),
+('SLICE', r'slice|Slice|SLICE'),
+('MIX', r'mix|Mix|MIX'),
+('FOLD', r'fold|Fold|FOLD'),
+('PREHEAT', r'preheat|Preheat|PREHEAT'),
+('OVEN', r'oven|Oven|OVEN'),
+('BAKE', r'bake|Bake|BAKE'),
 ('ID', r'[a-zA-Z_]\w*'),
 ('WHITESPACE', r'\s+'),
-('UNKNOWN', r'.')
+('UNKNOWN', r'.'),
 ```
 
 ### Code Examples:
 ```
-// 3*(5-3)
-3 mix Preheat 5 slice 3 Oven BAKE
+###1. Addition and Subtraction
+3 add 3 slice 2
+12.0
 ```
