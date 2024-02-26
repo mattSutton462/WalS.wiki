@@ -1,6 +1,9 @@
 # Wals Programming Language 
 
-### Tokens:
+## WalS Lexical Analyser: 
+- We decided to use a manually implemented lexical analyzer (lexer) for our programming language, where the lexer function takes a string of input text and breaks it down into tokens based on predefined patterns. Our lexer follows a manual approach to tokenization, where we explicitly define the token types and their corresponding patterns. This approach gives us complete control over the tokenization process and allows for ease of customization. Each token consists of a token type (INT, FLOAT, ADD, etc.) and its corresponding value in the input text. 
+
+## Tokens:
 ```
 ('FLOAT', r'\d+\.\d+'),                     # Floating Point Numbers
 ('INT', r'\d+'),                            # Integer Numbers
@@ -14,21 +17,4 @@
 ('ID', r'[a-zA-Z_]\w*'),                    # String
 ('WHITESPACE', r'\s+'),                     # Whitespace
 ('UNKNOWN', r'.'),                          # NOT LISTED
-```
-
-### Code Examples:
-**1. Addition and Subtraction**
-```
-3 add 3 slice 2
-12.0
-```
-**2. Addition and Subtraction**
-```
-10 mix 2 fold 5
-4.0
-```
-**3. Handling Decimal Numbers (Float)**
-```
-2.5 mix 3.5 slice 3 
-5.75
 ```
