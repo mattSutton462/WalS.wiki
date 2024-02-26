@@ -7,7 +7,7 @@
 * The evaluate_expression function processes these tokens and performs arithmetic operations based on cooking actions.
 * Our program invokes a shell-like interface where users can provide input.
 
-### Token Definitions:
+### Token Declaration:
 ```
 ('FLOAT', r'\d+\.\d+'),                     # Floating Point Numbers
 ('INT', r'\d+'),                            # Integer Numbers
