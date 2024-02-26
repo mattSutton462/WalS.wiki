@@ -25,8 +25,8 @@
 ```
 
 ### Code Examples:
+1. Addition and Subtraction
 ```
-###1. Addition and Subtraction
 3 add 3 slice 2
 12.0
 ```
