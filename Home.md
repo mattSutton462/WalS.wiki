@@ -2,18 +2,18 @@
 
 ### Tokens:
 ```
-('FLOAT', r'\d+\.\d+'),
-('INT', r'\d+'),
-('ADD', r'add|Add|ADD'),
-('SLICE', r'slice|Slice|SLICE'),
-('MIX', r'mix|Mix|MIX'),
-('FOLD', r'fold|Fold|FOLD'),
-('PREHEAT', r'preheat|Preheat|PREHEAT'),
-('OVEN', r'oven|Oven|OVEN'),
-('BAKE', r'bake|Bake|BAKE'),
-('ID', r'[a-zA-Z_]\w*'),
-('WHITESPACE', r'\s+'),
-('UNKNOWN', r'.'),
+('FLOAT', r'\d+\.\d+'),                     # Decimal Numbers
+('INT', r'\d+'),                            # Integer Numbers
+('ADD', r'add|Add|ADD'),                    # Addition
+('SLICE', r'slice|Slice|SLICE'),            # Subtraction
+('MIX', r'mix|Mix|MIX'),                    # Multiplication
+('FOLD', r'fold|Fold|FOLD'),                # Division
+('PREHEAT', r'preheat|Preheat|PREHEAT'),    # Left Paren
+('OVEN', r'oven|Oven|OVEN'),                # Right Paren
+('BAKE', r'bake|Bake|BAKE'),                # Newline
+('ID', r'[a-zA-Z_]\w*'),                    # String
+('WHITESPACE', r'\s+'),                     # Whitespace
+('UNKNOWN', r'.'),                          # NOT LISTED
 ```
 
 ### Code Examples:
@@ -26,11 +26,6 @@
 ```
 10 mix 2 fold 5
 4.0
-```
-**3. Handling Decimal Numbers (Float)**
-```
-2.5 mix 3.5 slice 3 
-5.75
 ```
 **3. Handling Decimal Numbers (Float)**
 ```
