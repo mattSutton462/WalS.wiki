@@ -1,4 +1,4 @@
-# Wals Language: 
+# Wals Programming Language 
 
 ### Tokens:
 ```
