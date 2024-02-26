@@ -5,7 +5,7 @@
 
 ### Additional Information:
 * The evaluate_expression function processes these tokens and performs arithmetic operations based on cooking actions.
-* Runs a shell-like interface where users can input cooking instructions, which are then tokenized and evaluated.
+* Our program invokes a shell-like interface where users can provide input.
 
 ### Token Definitions:
 ```
