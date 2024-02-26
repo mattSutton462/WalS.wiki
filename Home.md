@@ -1,14 +1,6 @@
-# WalS Programming Language Weekly Progression
-   * Summarizes the project's weekly progression and plans for the week to come.
+# Wals Language: 
 
-### Completed:
-   * Decided on a name for our programming language: WalS
-   * Designing and building the lexical analyzer (scanner/lexer) for our programming language.
-
-### Expected Future Progression:   
-   * Designing and building the parser for our programming language
-
-### Tokens
+### Tokens:
 ```
 ('FLOAT', r'\d+\.\d+'),
 ('INT', r'\d+'),
