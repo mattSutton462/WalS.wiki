@@ -2,7 +2,7 @@
 
 ### Tokens:
 ```
-('FLOAT', r'\d+\.\d+'),                     # Decimal Numbers
+('FLOAT', r'\d+\.\d+'),                     # Floating Point Numbers
 ('INT', r'\d+'),                            # Integer Numbers
 ('ADD', r'add|Add|ADD'),                    # Addition
 ('SLICE', r'slice|Slice|SLICE'),            # Subtraction
