@@ -8,7 +8,7 @@
 $ pip install ply
 ```
 
-### Additional Information:
+### Additional Language Information:
 * The evaluate_expression function processes these tokens and performs arithmetic operations based on cooking actions.
 * Our program invokes a shell-like interface where users can provide input.
 
@@ -27,3 +27,8 @@ $ pip install ply
 ('WHITESPACE', r'\s+'),                     # Whitespace
 ('UNKNOWN', r'.'),                          # NOT LISTED
 ```
+
+### Wals Parser Generator:
+-
+
+### Viewing the Parser's Abstract Syntax Tree (AST):
