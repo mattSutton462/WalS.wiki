@@ -29,6 +29,13 @@ $ pip install ply
 ```
 
 ### Wals Parser Generator:
--
+- 
 
 ### Viewing the Parser's Abstract Syntax Tree (AST):
+- Run Wals_Abstract_Syntax_Tree.py in a new terminal and input the characters you would like to be displayed in an AST format
+
+### Wals_Abstract_Syntax_Tree.py
+```
+Wals > 10*(2+5)-4^2 
+Serialized AST: {"-": [{"*": [10, {"+": [2, 5]}]}, {"^": [4, 2]}]}
+```
