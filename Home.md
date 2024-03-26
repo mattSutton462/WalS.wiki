@@ -82,7 +82,7 @@ def p_expression_increment_decrement(p):
 ### Viewing the Parser's Abstract Syntax Tree (AST):
 - Run the Wals_Abstract_Syntax_Tree.py file in a separate terminal and input the characters you would like to be displayed in an AST format. This information is stored and displayed utilizing JSON.
 
-### Wals_Abstract_Syntax_Tree.py
+### Using Wals_Abstract_Syntax_Tree.py
 ```
 Wals > 10*(2+5)-4^2 
 Serialized AST: {"-": [{"*": [10, {"+": [2, 5]}]}, {"^": [4, 2]}]}
