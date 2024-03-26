@@ -32,7 +32,7 @@ $ pip install ply
 - 
 
 ### Viewing the Parser's Abstract Syntax Tree (AST):
-- Run the Wals_Abstract_Syntax_Tree.py file in a separate terminal and input the characters you would like to be displayed in an AST format
+- Run the Wals_Abstract_Syntax_Tree.py file in a separate terminal and input the characters you would like to be displayed in an AST format. This information is stored and displayed utilizing JSON.
 
 ### Wals_Abstract_Syntax_Tree.py
 ```
