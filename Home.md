@@ -3,7 +3,7 @@
 ### WalS Lexical Analyser: 
 - We decided to use PLY (Python Lex-Yacc) as the lexical analyzer (lexer) for our Python-based programming language, where the lexer function takes a string of input text and breaks it down into tokens based on predefined patterns. Ply's lexer follows a manual approach to tokenization, where we explicitly define the token types and their corresponding patterns. This gives us complete control over the tokenization process and allows for ease of customization. Each token consists of a token type (INT, FLOAT, ADD, etc.) and its corresponding value in the input text.  
 
-###Installing PLY on your machine
+### Installing PLY on your machine:
 '''
 $ pip install ply
 '''
