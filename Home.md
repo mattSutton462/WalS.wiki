@@ -116,7 +116,7 @@ Serialized AST: {"-": [{"*": [10, {"+": [2, 5]}]}, {"^": [4, 2]}]}
 ### Variable Declaration and Handling:
 * Variables are stored in a dictionary, where their corresponding names and values are held during runtime.
 
-**Variable Example**
+**Variable Handling**
 ```
 Wals > x = 5
 5
