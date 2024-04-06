@@ -31,6 +31,19 @@ $ pip install ply
 - The program enters a loop where it first prompts the user to input text (Wals > ). The input text is tokenized by the lexer, where the tokenized input is parsed by the parser, which constructs an abstract syntax tree (AST) representing the input.
 - The parser is built using yacc.yacc().
 
+### Parsing Definition Example:
+* yacc.py uses a tuple ‘p’ containing the components of the matches rule:
+* P[0] is reserved for the left side (expression), P[1] and onwards represents the right side (BOOLEAN)
+** Grammar Rule for Booleans**
+```
+def p_expression_boolean(p):
+    'expression : BOOLEAN'
+    if p[1] == 'true':
+        p[0] = True
+    else:
+        p[0] = False
+```
+
 ### Parsing Rules:
 **1. Precedence**
 ```
