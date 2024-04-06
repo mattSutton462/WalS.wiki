@@ -27,7 +27,7 @@ $ pip install ply
 ```
 
 ### Wals Parser Definition:
-- The parser we decided on was yacc.py, which is Ply’s built-in parser generator. Our grammar rules are defined using a series of parser functions--each defining different parts of our language's syntax. Yacc.py defines these rules by utilizing a left-hand side (LHS) and a right-hand side (RHS), where the LHS represents the non-terminal symbol being defined, and the RHS represents a sequence of terminals and non-terminals. For example, p_expression_binop (listed down below) defines binary operations like addition, subtraction, etc. Each rule specifies how to construct an abstract syntax tree (AST) node representing the operation, the precedence of operators is also defined to resolve further ambiguities.
+- The parser we decided on was yacc.py, which is Ply’s built-in parser generator. Our grammar rules are defined using a series of parser functions, each defining different parts of our language's syntax. Yacc.py defines these rules by utilizing a left-hand side (LHS) and a right-hand side (RHS), where the LHS represents the non-terminal symbol being defined, and the RHS represents a sequence of terminals and non-terminals. For example, p_expression_binop (listed down below) defines binary operations like addition, subtraction, etc. Each rule specifies how to construct an abstract syntax tree (AST) node representing the operation, the precedence of operators is also defined to resolve further ambiguities.
 - The program enters a loop where it first prompts the user to input text (Wals > ). The input text is tokenized by the lexer, where the tokenized input is parsed by the parser, which constructs an abstract syntax tree (AST) representing the input.
 - The parser is built using yacc.yacc().
 
