@@ -60,7 +60,7 @@ precedence = (
 ```
 
 ### Arithmetic Parsing Rules Example:
-**2. Grammar Rules)**
+**2. Grammar Rules**
 ```
 def p_expression_binop(p):
     '''expression : expression PLUS expression
@@ -111,6 +111,20 @@ def p_expression_binop(p):
 ```
 Wals > 10 * (2 + 5) - 4^2 
 Serialized AST: {"-": [{"*": [10, {"+": [2, 5]}]}, {"^": [4, 2]}]}
+```
+
+### Variable Declaration and Handling:
+* Variables are stored in a dictionary, where their corresponding names and values are held during runtime.
+**Variable Example**
+```
+Wals > x = 5
+5
+Wals > y = 10
+10
+Wals > z = x + y
+15
+Wals > print(z)
+15
 ```
 
 ### Error Handling:
