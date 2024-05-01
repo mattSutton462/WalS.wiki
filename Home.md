@@ -91,7 +91,8 @@ def p_expression_binop(p):
                   | expression GT expression
                   | expression GTE expression
                   | expression AND expression
-                  | expression OR expression'''
+                  | expression OR expression
+                  | NUMBER'''
     if p[2] == 'add':
         p[0] = p[1] + p[3]
     elif p[2] == 'slice':
