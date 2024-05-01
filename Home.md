@@ -78,7 +78,7 @@ precedence = (
 ### Arithmetic Parsing Rules Example:
 **2. Grammar Rules**
 ```
-def p_expression_binop(p):
+def p_expression(p):
     '''expression : expression PLUS expression
                   | expression MINUS expression
                   | expression TIMES expression
@@ -139,7 +139,7 @@ Wals > x = 5
 5
 Wals > y = 10
 10
-Wals > z = x + y
+Wals > z = x add y
 15
 Wals > bake preheat z oven
 // print(z)
