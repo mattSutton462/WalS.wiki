@@ -19,6 +19,7 @@ t_DIVIDE = r'fold'
 t_POWER = r'\*\*'
 t_LPAREN = r'preheat'
 t_RPAREN = r'oven'
+t_PRINT = 'bake'
 t_EQ = r'=='
 t_NEQ = r'!='
 t_LT = r'<'
@@ -38,7 +39,6 @@ t_TO = r'to'
 t_INCREMENT = r'\+\+'
 t_DECREMENT = r'--'
 t_ASSIGN = r'='
-t_PRINT = r'print' 
 t_BOOLEAN = r'true|false'
 ```
 
@@ -141,7 +141,7 @@ Wals > y = 10
 10
 Wals > z = x + y
 15
-Wals > print preheat z oven
+Wals > bake preheat z oven
 // print(z)
 15
 ```
