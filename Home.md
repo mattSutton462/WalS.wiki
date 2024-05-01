@@ -12,18 +12,34 @@ $ pip install ply
 
 ### Token Declaration:
 ```
-('FLOAT', r'\d+\.\d+'),                     # Floating Point Numbers
-('INT', r'\d+'),                            # Integer Numbers
-('ADD', r'add|Add|ADD'),                    # Addition
-('SLICE', r'slice|Slice|SLICE'),            # Subtraction
-('MIX', r'mix|Mix|MIX'),                    # Multiplication
-('FOLD', r'fold|Fold|FOLD'),                # Division
-('PREHEAT', r'preheat|Preheat|PREHEAT'),    # Left Paren
-('OVEN', r'oven|Oven|OVEN'),                # Right Paren
-('BAKE', r'bake|Bake|BAKE'),                # Newline
-('ID', r'[a-zA-Z_]\w*'),                    # String
-('WHITESPACE', r'\s+'),                     # Whitespace
-('UNKNOWN', r'.'),                          # NOT LISTED
+t_PLUS = r'add'
+t_MINUS = r'slice'
+t_TIMES = r'mix'
+t_DIVIDE = r'fold'
+t_POWER = r'\*\*'
+t_LPAREN = r'preheat'
+t_RPAREN = r'oven'
+t_EQ = r'=='
+t_NEQ = r'!='
+t_LT = r'<'
+t_LTE = r'<='
+t_GT = r'>'
+t_GTE = r'>='
+t_AND = r'&&'
+t_OR = r'\|\|'
+t_NOT = r'!'
+t_IF = r'if'
+t_ELSE = r'else'
+t_THEN = r'then'
+t_WHILE = r'while'
+t_FOR = r'for'
+t_DO = r'do'
+t_TO = r'to'
+t_INCREMENT = r'\+\+'
+t_DECREMENT = r'--'
+t_ASSIGN = r'='
+t_PRINT = r'print' 
+t_BOOLEAN = r'true|false'
 ```
 
 ### Wals Parser Definition:
@@ -76,13 +92,13 @@ def p_expression_binop(p):
                   | expression GTE expression
                   | expression AND expression
                   | expression OR expression'''
-    if p[2] == '+':
+    if p[2] == 'add':
         p[0] = p[1] + p[3]
-    elif p[2] == '-':
+    elif p[2] == 'slice':
         p[0] = p[1] - p[3]
-    elif p[2] == '*':
+    elif p[2] == 'mix':
         p[0] = p[1] * p[3]
-    elif p[2] == '/':
+    elif p[2] == 'fold':
         p[0] = p[1] / p[3]
     elif p[2] == '**':
         p[0] = p[1] ** p[3]
@@ -107,7 +123,7 @@ def p_expression_binop(p):
 ### Viewing the Parser's Abstract Syntax Tree (AST):
 - Run the Wals_Abstract_Syntax_Tree.py file in a separate terminal and input the characters to be displayed in an AST format. The user input starts off as an unserialization of tokens produced by the lexer then serializes them to produce an AST by the parser and displayed utilizing JSON. 
 
-### Using Wals_Abstract_Syntax_Tree.py
+### Using Wals_Abstract_Syntax_Tree.py (using regen expression for simplicity)
 ```
 Wals > 10 * (2 + 5) - 4^2 
 Serialized AST: {"-": [{"*": [10, {"+": [2, 5]}]}, {"^": [4, 2]}]}
@@ -124,7 +140,8 @@ Wals > y = 10
 10
 Wals > z = x + y
 15
-Wals > print(z)
+Wals > print preheat z oven
+// print(z)
 15
 ```
 
